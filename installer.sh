@@ -20,7 +20,7 @@ touch build/__init__.py
 
 git clone "https://www.github.com/pcannon09/argx.git" ./tmp/argx
 cd ./tmp/argx
-git checkout tags/1.0.2-build
+git checkout tags/1.2.2-2-build
 cd ../../
 
 rm -rf ./tmp/argx/.git/
