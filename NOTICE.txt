@@ -1,0 +1,42 @@
+NOTICE
+======
+
+Argx-Py - Argument Parsing Library Python
+
+Copyright (c) 2025 pcannon09
+All rights reserved.
+
+-------------------------------------------------------------------------------
+Licensing Information
+-------------------------------------------------------------------------------
+
+- Versions with tag **1.0.2-1-build and earlier** were released under the MIT License.
+  These versions remain permanently available under MIT terms.
+
+- Version **1.0.2-1-build and later** are released under the GNU General Public License,
+  version 3 (GPLv3). All future releases of Argx will follow GPLv3 terms.
+
+- When Argx is used for Argx-Py, you must comply with the Licensing of the used version for Argx
+  Check https://github.com/pcannon09/argx/blob/main/NOTICE.txt for more details
+
+-------------------------------------------------------------------------------
+Summary
+-------------------------------------------------------------------------------
+
+- Anyone using or redistributing Argx **1.0.2-1-build or earlier** may continue to do
+  so under the MIT License.
+
+- Anyone using or redistributing Argx **1.0.2-1-build or later** must comply with the
+  GPLv3 License.
+
+- Must comply with any licenses when using or redistributing Argx and Argx-Py
+
+- This transition ensures that Argx remains free software while protecting the
+  rights of contributors and users.
+
+For full details, please refer to:
+
+- MIT License:     https://opensource.org/licenses/MIT
+- GPLv3 License:   https://www.gnu.org/licenses/gpl-3.0.en.html
+- Argx Notice:	   https://github.com/pcannon09/argx/blob/main/NOTICE.txt
+
